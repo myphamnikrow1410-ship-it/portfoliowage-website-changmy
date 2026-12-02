@@ -13,7 +13,7 @@
   },
   "about": [
     "I’m an Investment Economics graduate with honors from the Academy of Finance. Economic research has shaped the way I think: gathering information carefully, questioning what it means, and bringing different findings together.",
-    "Through academic research and business analysis projects, I’ve worked on data collection, market research, competitor analysis, and customer needs assessment. I enjoy making sense of qualitative information and turning it into clear, evidence-based recommendations.",
+    "Through academic research and business analysis Projects, I’ve worked on data collection, market research, competitor analysis, and customer needs assessment. I enjoy making sense of qualitative information and turning it into clear, evidence-based recommendations.",
     "I’m skilled in Microsoft Excel and familiar with Google Sheets, with a growing interest in data analytics, visualization, and labor market research. I’m eager to contribute my research capabilities while developing practical data analysis and visualization skills in an international working environment."
   ],
   "philosophy": "Stay curious, think critically, and let evidence guide the way. I believe every piece of information holds an opportunity to discover something meaningful.",
@@ -61,7 +61,7 @@
       "description": "Recommendations to Enhance Effective Investment in Vietnam's Carbon Credit Market."
     }
   ],
-  "projects": [
+  "Projects": [
     {
       "id": "hitalent",
       "name": "HiTalent – Recruitment Management System",
