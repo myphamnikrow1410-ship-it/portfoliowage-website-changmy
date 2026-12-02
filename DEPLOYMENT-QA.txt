@@ -1,0 +1,80 @@
+PHAM HONG CHANG MY — RESEARCH & DATA ANALYSIS PORTFOLIO
+Verification date: 03 December 2026 (Asia/Bangkok)
+
+SOURCE REVIEW
+- All three pages of the latest CV PDF were extracted and visually reviewed.
+- The portrait was extracted directly from the PDF and converted to lossless WebP.
+- Original portfolio source, both retained project screenshots and the StepUpEdu attachment were reviewed.
+- Latest CV content supersedes the previous homepage's BA positioning and former third project.
+
+CONTENT — EXECUTED STATIC REVIEW
+- Eight sections in order: Profile, About, Education, Projects, Achievements, Skills, Certifications & Languages, Contact.
+- Name, two professional directions, phone, email, Hanoi City location, degree, major, GPA, recognition and thesis checked.
+- About Me reflects all current Professional Summary themes; philosophy preserves the provided text.
+- All 11 current project responsibilities retained: HiTalent 4, Sân Vui 4, StepUpEdu 3.
+- Five research achievements, 16 skills, six certificate titles/links, TOEIC evidence URL and four exact scores checked.
+- No unsupported SQL, Python, Power BI, Tableau or statistical proficiency introduced.
+- No outdated Giúp việc nhanh project, old phone, old location, old Sân Vui metrics or former portfolio domain on the homepage.
+- HiTalent's original six detailed stages and nine artifact entries retained from previous supplied source; new CV research contributions shown on both pages.
+- Exactly one project navigation action on homepage: HiTalent -> projects/hitalent/.
+- Sân Vui and StepUpEdu have no links, buttons, tabindex, accordions, click handlers or navigation roles.
+
+ASSETS / PATHS — EXECUTED CHECKS
+- 44 local HTML/CSS resource references and 25 local URL fragments resolve. No duplicate IDs or missing image alt text.
+- CV PDF is byte-identical to the attachment: 603830 bytes.
+  SHA256: 26f8987e34ee075aabf98a907911c140ff2a934fb5e1768f356f2983897d440a
+- StepUpEdu screenshot is byte-identical to the attachment: 41562 bytes, 1600 x 1280.
+  SHA256: cc1e5acaa917ec3bf06445a19c17f32ad2e577caa0bd9a96c5214e57507c5d7d
+- HiTalent and Sân Vui images unchanged from original portfolio.
+- All four WebP images successfully decoded. Favicon is local SVG.
+- Inter WOFF2 and OFL license are included locally; browser confirmed Inter loads.
+- Local HTTP serving checked for both directory routes and every public file, including PDF, favicon and font.
+
+BROWSER — ACTUALLY EXECUTED IN CHROME
+- Two pages x six widths (320, 390, 767, 768, 1024, 1440 px) x two themes (light/dark): 24 combinations.
+- Same-origin iframe layout testing in a real browser, not physical devices.
+- Zero failures in the browser checks for overflow, text containment, image loading, navigation overlap, action overlap, section order, project interactions and local resources.
+- Actual screenshot inspection of all eight homepage sections and all eight case-study sections.
+- No horizontal overflow, clipped text, missing images, distorted images or overlapping controls observed.
+- All three project media frames have consistent dimensions. Images use contain and are not cropped/distorted.
+- StepUpEdu is explicitly captioned as a UI design artifact. Fine screenshot text is naturally reduced on mobile; the full original image remains included.
+- Mobile menu opens/closes; Escape returns focus to the menu; choosing a section closes the menu.
+- Theme toggles and persists after reload and page navigation.
+- Homepage navigation, HiTalent case contents, case journey and Back to Projects checked.
+- Clicking Sân Vui/StepUpEdu images does not navigate.
+- Download CV returned HTTP 200 with a valid PDF signature; an actual click produced a browser download.
+- Copy email click displayed the success status. Native clipboard contents were not independently read.
+- No website-origin console error/warning observed. Only a browser extension metadata warning appeared in raw logs; it is not from the delivered code.
+
+COLOR / ACCESSIBILITY — EXECUTED CALCULATION + STATIC REVIEW
+- Text contrast against the main surface: primary 13.31:1, secondary 5.11:1.
+- Secondary text on tinted surface: 4.77:1.
+- Primary button white text: 4.76:1; hover: 6.84:1.
+- Light-theme link text: 6.66:1.
+- Dark-theme primary/secondary/link combinations tested: 13.66:1 / 7.05:1 / 8.45:1.
+- These tested text combinations meet a 4.5:1 threshold. This is not a claim of a complete formal WCAG audit.
+- Skip link, semantic regions, visible focus, menu ARIA, image alt text and reduced-motion CSS present.
+
+TECHNICAL / DEPLOYMENT — EXECUTED CHECKS
+- node --check passed for build.mjs, site.js and theme-init.js.
+- Optional generator ran successfully under Node v24.22.3.
+- Clean-room regeneration after deleting both HTML pages reproduced both delivered pages byte-for-byte.
+- Vercel config values validate against the published schema and match documented static hosting settings.
+- Existing vercel.json kept unchanged: framework null, outputDirectory public, buildCommand empty, installCommand empty, trailingSlash true.
+- No package.json, npm dependencies, backend, Node engine range or npm cache configuration required.
+- No Vercel build is needed: generated static HTML already exists in public.
+- Final ZIP contains project-root files directly, with no extra wrapper folder, QA harness, temporary files, .git, node_modules, .vercel, secrets or stale duplicated output.
+
+EXTERNAL LINK CHECKS — HTTP EXECUTION
+- Original HiTalent project URL returned HTTP 200; all six linked artifact fragment IDs exist.
+- Six Google Drive certificate preview URLs and TOEIC preview URL returned HTTP 200 without redirect.
+- HTTP 200 does not independently confirm each visitor's permission to view/download those documents.
+
+NOT VERIFIED / NOT PERFORMED
+- No production deployment or GitHub push was performed during this delivery.
+- Vercel account settings, production domain routing and Deployment Protection require checking after importing/redeploying the repository.
+- Native email/phone application launching and actual email sending were not tested; mailto/tel recipients were checked.
+- No Gmail API/OAuth/backend is used or required.
+- Physical iOS/Android devices and Safari/Firefox were not tested.
+- External document sharing permissions are controlled by their owners.
+- No independent artifact URL was supplied for HiTalent Use Cases, User Flows or State Diagrams; their known counts remain visible without fabricated links.
