@@ -173,7 +173,7 @@ const profileSection = `<section id="profile" class="profile-section" aria-label
       <address class="profile-contact" aria-label="Contact information">
         <div class="contact-line"><a href="tel:${e(phoneHref)}">${ic('phone')}<span>${e(profile.phone)}</span></a></div>
         <div class="email-row">
-          <a class="email-link" href="mailto:${e(profile.email)}">${ic('mail')}<span>${e(profile.email)}</span></a>
+          <a class="email-link" href="https://mail.google.com/mail/?view=cm&fs=1&to=${encodeURIComponent(profile.email)}">${ic('mail')}<span>${e(profile.email)}</span></a>
           <button class="icon-button copy-button" type="button" data-copy="${e(profile.email)}" hidden aria-label="Copy email address" title="Copy email address">${ic('copy')}<span>Copy</span></button>
         </div>
         <p class="copy-status" role="status" aria-live="polite"></p>
@@ -247,11 +247,11 @@ const credentials = section('certifications', 'Certifications & Languages', `
 
 const contact = section('contact', "Let's Connect", `
   <address class="contact-details">
-    <a class="email-link" href="mailto:${e(profile.email)}">${ic('mail')}<span>${e(profile.email)}</span></a>
+    <a class="email-link" href="https://mail.google.com/mail/?view=cm&fs=1&to=${encodeURIComponent(profile.email)}">${ic('mail')}<span>${e(profile.email)}</span></a>
     <a class="contact-phone" href="tel:${e(phoneHref)}">${ic('phone')}<span>${e(profile.phone)}</span></a>
     <div class="location">${ic('pin')}<span>${e(profile.location)}</span></div>
   </address>
-  <div class="actions"><a class="button primary" href="mailto:${e(profile.email)}">${ic('mail')} Email Me</a></div>`);
+  <div class="actions"><a class="button primary" href="https://mail.google.com/mail/?view=cm&fs=1&to=${encodeURIComponent(profile.email)}">${ic('mail')} Email Me</a></div>`);
 
 const homepage = layout({
   title: `${profile.name} — Research & Data Analysis Portfolio`,
