@@ -1,0 +1,60 @@
+CHANG MY RESEARCH DATA PORTFOLIO — SCOPED DOCX UPDATE
+Verification date: 03 December 2026 (Asia/Bangkok)
+
+BASELINE / SCOPE
+- Used the attached Chang_My_Research_Data_Portfolio_2026(1).zip as the exact baseline.
+- Reviewed both rendered DOCX pages, all eight embedded screenshots, text and link relationships.
+- This update changes only the eight requested items. No new design system, dependency or architecture was introduced.
+
+REQUESTED CHANGES
+1. Removed Explore projects and Download CV from the hero, together with their now-empty actions wrapper.
+2. Replaced HiTalent's Explore case study label with View and set its href to https://hitalent-portfolio.vercel.app/.
+   Existing button class, arrow icon and same-tab behavior retained.
+3. Renamed StepUpEdu to: StepUpEdu - Online Teaching & Learning Management System.
+4. Changed the project section heading to lowercase: projects.
+5. Changed the achievement section heading to lowercase: achievements.
+6. Changed navigation Research to Achievements; href remains #achievements.
+7. Removed only the requested closing quote from Let's Connect; contact details and Email Me remain.
+8. Verified Email Me already uses exactly mailto:myphamnikrow1410@gmail.com, without subject/body.
+
+FILES
+- Changed website source/output: src/content.json, scripts/build.mjs, public/index.html.
+- Changed nonpublic documentation: README.md and this DEPLOYMENT-QA.txt, to reflect the new CTA/labels and current verification.
+- No file was added or removed. The project still contains the same 19 file paths.
+- All 14 other files are byte-identical to the uploaded ZIP: stylesheet, both JavaScript files, all four images, CV PDF, font and font license, favicon, local HiTalent page, vercel.json and .gitignore.
+- Local HiTalent remains at /projects/hitalent/. The homepage View button now intentionally opens the external HiTalent website instead.
+- CV remains at /assets/documents/Pham-Hong-Chang-My-CV.pdf even though the hero download button was removed.
+
+EXECUTED SOURCE / BUILD CHECKS
+- Homepage matches the baseline after applying only the explicitly requested text/href replacements and two element removals.
+- JSON differences are limited to the StepUpEdu name and removal of the closing sentence.
+- All research achievement data, Sân Vui content, StepUpEdu description/image and local HiTalent case-study content are preserved.
+- 19 local HTML resource/path references and 24 local fragments resolve. No duplicate IDs, missing image alt text or HTML tag-nesting errors found.
+- node --check passed for build.mjs, site.js and theme-init.js.
+- Clean-room regeneration after deleting both output HTML pages reproduced both delivered pages byte-for-byte; generator exited 0.
+- Local HTTP execution: both directory routes and all public files returned HTTP 200, including CSS, JavaScript, images, CV, font, license and favicon.
+- Vercel configuration is unchanged and validates against the official schema cached during the preceding verification.
+- Vercel publishes public/ with no install/build command. No package.json or npm dependency is needed.
+
+PRESERVATION NOTE
+- No font, font size, color, padding, margin, media size, border, hover rule, responsive rule or JavaScript behavior was changed.
+- Removing content and changing label lengths naturally changes the space occupied by those requested elements. No compensating empty blocks or unrelated spacing overrides were introduced.
+
+DEPLOYMENT / LIMITS
+- No GitHub push or Vercel production deployment was performed.
+- Local and browser execution does not verify the settings of the user's Vercel account or production deployment protection.
+- Email Me is a valid native mailto link; opening a particular mail app/Gmail depends on the viewer's mail-handler configuration. No native email application launch or email sending is claimed.
+- All fonts, images, CV and local project assets are included. No placeholder or new external runtime dependency was introduced.
+
+BROWSER — EXECUTED IN CHROME FOR THIS UPDATE
+- Checked the updated homepage at 320, 390, 768 and 1440 px in light and dark themes.
+- All eight requested changes were verified in rendered content; compared typography/color/spacing styles match the baseline.
+- No horizontal overflow, navigation/theme control overlap or missing assets observed.
+- Real desktop Achievements click reached #achievements and set aria-current=location; section aligned below the sticky header.
+- Real 390px mobile Menu -> Achievements click closed the menu, reached the section and set its active state.
+- Actual View click navigated successfully in the same tab to https://hitalent-portfolio.vercel.app/; destination title: HiTalent — Recruitment Operations Management.
+- Local HiTalent page, images, Inter font, CSS/JavaScript, favicon and CV PDF loaded.
+- Email Me href verified exactly; no native email application launch claimed.
+- No website-origin console errors observed. An extension metadata error was unrelated to the delivered source.
+- Early automation sampled smooth scrolling in offscreen frames too soon; those navigation checks were repeated after settling and through actual clicks. No source fix was required.
+- These are actual Chrome viewport checks, not testing on physical devices. No production deployment was performed.
