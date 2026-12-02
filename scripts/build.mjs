@@ -37,7 +37,7 @@ const links = [
   ['Projects', 'projects'],
   ['Achievements', 'achievements'],
   ['Skills', 'skills'],
-  ['Credentials', 'certifications'],
+  ['Certifications & Languages', 'certifications'],
   ['Contact', 'contact']
 ];
 
